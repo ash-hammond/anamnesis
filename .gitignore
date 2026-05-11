@@ -1,0 +1,59 @@
+# Build results
+bin/
+obj/
+dist/
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+*.user
+*.userprefs
+
+# ReSharper cache
+.resharper
+.resharper.user
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# User-specific settings
+appsettings.Development.json
+
+# Node modules (if using npm)
+node_modules/
+package-lock.json
+npm-debug.log
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# Temp files
+*.tmp
+*.temp
+*~
+
+# IDE
+.idea/
+.project
+.classpath
+
+# .NET specific
+.config/
+*.DotSettings.user
+
+# Runtime files
+*.db
+*.sqlite
+*.sqlite3
